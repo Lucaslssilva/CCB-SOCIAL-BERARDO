@@ -1,11 +1,11 @@
 {
-    "name": "ccb_social",
-    "short_name": "ccb_social",
+    "name": "CCB Social Berardo",
+    "short_name": "CCB Social",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#2B4C7E",
+    "theme_color": "#1B8B97",
+    "description": "CCB Social Berardo — Gestão Social SCFV, CadÚnico Social, Cursos e Cestas Básicas.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

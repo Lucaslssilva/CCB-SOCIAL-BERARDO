@@ -1059,7 +1059,7 @@ class AppState extends ChangeNotifier {
   }
 
   void _seedFigmaDefaults() {
-    _notificacoes = const [
+    _notificacoes = [
       NotificacaoModel(
         id: 'not_1',
         titulo: '2 famílias aguardando retirada de Cesta Básica',
@@ -1086,7 +1086,7 @@ class AppState extends ChangeNotifier {
       ),
     ];
 
-    _cursos = const [
+    _cursos = [
       CursoModel(
         id: '11111111-1111-1111-1111-111111111101',
         nome: 'Curso de Trança Afro',
@@ -1169,7 +1169,7 @@ class AppState extends ChangeNotifier {
       ),
     ];
 
-    _jovens = const [
+    _jovens = [
       JovemModel(
         id: '22222222-2222-2222-2222-222222222201',
         nomeCompleto: 'Ana Clara dos Santos',
@@ -1366,7 +1366,7 @@ class AppState extends ChangeNotifier {
       ),
     ];
 
-    _cestas = const [
+    _cestas = [
       CestaBasicaModel(
         id: '33333333-3333-3333-3333-333333333301',
         jovemId: '22222222-2222-2222-2222-222222222201',
